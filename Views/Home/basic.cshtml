@@ -15,7 +15,8 @@
 </head>
 <body>
     <h1>Talking Avatar Service Demo</h1>
-    <input type="hidden" id="clientId" value="@Model.ToString()"></input>
+    @* <input type="hidden" id="clientId" value="@Model.ToString()"></input> *@
+    <input id="clientId" type="text" size="36" style="font-size: medium;" value="@Model.ToString()" />
 
     <div id="configuration">
         <h2 style="background-color: white; width: 300px;">TTS Configuration</h2>
